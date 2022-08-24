@@ -14,4 +14,7 @@
 ### 还原镜像 npm config set registry https://registry.npmjs.org
 ### 淘宝镜像 npm config set registry https://registry.npm.taobao.org
 ### 查看镜像 npm config get registry
-## 
+## VS Code 
+### cannot be loaded because running scripts is disabled on this system
+### Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
