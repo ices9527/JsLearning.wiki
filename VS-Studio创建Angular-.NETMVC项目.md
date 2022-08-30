@@ -9,3 +9,9 @@
 > Check APP URL in GlobalMarketAPI launch profiles UI.
 > go to the proxy.conf.js
 7. press “F5” or click “Start”
+
+## Error
+Your connection is not private. Attackers might be trying to steal your information from localhost
+
+The error is caused because the certificates used during running/debugging provided by the .NET 5 SDK have not been trusted on the localhost. The DotNet CLI provides a command-line for trusting these certificates:
+dotnet dev-certs https --trust
